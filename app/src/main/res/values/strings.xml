@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TaskFlow</string>
+
+    <string name="login_title">Вход в TaskFlow</string>
+    <string name="login_email_hint">Email</string>
+    <string name="login_password_hint">Пароль</string>
+    <string name="login_button">Войти</string>
+    <string name="error_email_empty">Введите email</string>
+    <string name="error_email_invalid">Некорректный email</string>
+    <string name="error_password_short">Пароль должен быть не короче 6 символов</string>
+    <string name="error_wrong_credentials">Неверный email или пароль</string>
+
+    <string name="tasks_title">Задачи</string>
+    <string name="tasks_greeting">Привет, %1$s</string>
+    <string name="tasks_counter">Выполнено: %1$d из %2$d</string>
+    <string name="tasks_empty">Задач пока нет</string>
+    <string name="add_task">Добавить задачу</string>
+    <string name="delete_task">Удалить задачу</string>
+    <string name="logout">Выйти</string>
+
+    <string name="dialog_add_title">Новая задача</string>
+    <string name="dialog_task_hint">Название</string>
+    <string name="dialog_save">Сохранить</string>
+    <string name="dialog_cancel">Отмена</string>
+    <string name="error_task_empty">Введите название</string>
+    <string name="error_task_too_long">Не более %1$d символов</string>
+    <string name="error_task_duplicate">Такая задача уже есть</string>
+</resources>
